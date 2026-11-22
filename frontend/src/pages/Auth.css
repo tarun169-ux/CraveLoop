@@ -1,0 +1,381 @@
+
+/* Shared navigation */
+.navbar {
+    min-height: 76px;
+    padding: 16px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffdf9;
+    border-bottom: 1px solid #eee9e2;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.brand {
+    color: #242321;
+    font-size: 27px;
+    font-weight: 850;
+    text-decoration: none;
+    letter-spacing: -1.5px;
+}
+
+.brand span {
+    color: #ed493d;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.nav-links a,
+.nav-logout {
+    color: #373431;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.nav-links a:hover {
+    color: #ed493d;
+}
+
+.nav-links .nav-cta {
+    background: #ed493d;
+    color: white;
+    padding: 12px 19px;
+    border-radius: 30px;
+}
+
+.nav-logout {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Authentication pages */
+.auth-page {
+    min-height: calc(100vh - 76px);
+    padding: 55px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f5ef;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 38px;
+    background: white;
+    border: 1px solid #eee8df;
+    border-radius: 22px;
+    box-shadow: 0 15px 55px rgba(45, 35, 20, 0.06);
+}
+
+.register-card {
+    max-width: 500px;
+}
+
+.auth-brand {
+    display: inline-block;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #ed493d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.auth-card h1,
+.explore-heading h1,
+.dashboard-welcome h1 {
+    color: #282522;
+    font-size: clamp(30px, 5vw, 42px);
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+    margin: 12px 0;
+}
+
+.auth-description,
+.dashboard-welcome > p:last-child {
+    color: #79736c;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.role-switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f5f2ed;
+    padding: 5px;
+    border-radius: 12px;
+    margin: 25px 0;
+    gap: 5px;
+}
+
+.role-switch button {
+    padding: 12px 8px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #6d6861;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.role-switch button.selected {
+    background: white;
+    color: #ed493d;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.auth-card form,
+.upload-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.auth-card label,
+.upload-card label {
+    margin-top: 9px;
+    color: #393530;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.auth-card input,
+.upload-card input,
+.upload-card textarea {
+    width: 100%;
+    padding: 14px 15px;
+    background: #fff;
+    border: 1px solid #e7e1d8;
+    border-radius: 10px;
+    outline: none;
+    font: inherit;
+    font-size: 14px;
+}
+
+.auth-card input:focus,
+.upload-card input:focus,
+.upload-card textarea:focus {
+    border-color: #ed493d;
+    box-shadow: 0 0 0 3px rgba(237, 73, 61, 0.09);
+}
+
+.primary-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 15px 20px;
+    border: 0;
+    border-radius: 11px;
+    background: #ed493d;
+    color: white;
+    font-size: 14px;
+    font-weight: 750;
+    cursor: pointer;
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+.primary-button:hover {
+    background: #d83b31;
+}
+
+.primary-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.auth-bottom {
+    margin-top: 24px;
+    color: #77716a;
+    font-size: 13px;
+    text-align: center;
+}
+
+.auth-bottom a {
+    color: #ed493d;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-error,
+.error-text {
+    color: #c52c27;
+    font-size: 13px;
+}
+
+.form-success {
+    color: #16834d;
+    font-size: 13px;
+}
+
+.auth-loading,
+.page-message {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    color: #6e675f;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Explore */
+.explore-page,
+.dashboard-page {
+    min-height: calc(100vh - 76px);
+    background: #faf8f3;
+    padding: 55px 6%;
+}
+
+.explore-heading {
+    margin-bottom: 35px;
+}
+
+.explore-heading > div > p:last-child {
+    color: #77716a;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.food-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #eee8df;
+    border-radius: 17px;
+}
+
+.food-video {
+    width: 100%;
+    height: 340px;
+    background: #242321;
+}
+
+.food-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.food-details {
+    padding: 18px;
+}
+
+.food-details h2 {
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.food-details p {
+    color: #77716a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.food-details strong {
+    color: #ed493d;
+    font-size: 17px;
+}
+
+.empty-state {
+    padding: 75px 20px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+}
+
+.button-link {
+    max-width: 200px;
+    margin: 20px auto;
+}
+
+/* Partner dashboard */
+.dashboard-welcome {
+    margin-bottom: 35px;
+}
+
+.upload-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 32px;
+    background: white;
+    border: 1px solid #eee8df;
+    border-radius: 19px;
+}
+
+.upload-card h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.muted {
+    color: #817b73;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.upload-card textarea {
+    resize: vertical;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .brand {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 13px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a,
+    .nav-logout {
+        font-size: 12px;
+    }
+
+    .auth-page {
+        padding: 25px 14px;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .explore-page,
+    .dashboard-page {
+        padding: 35px 5%;
+    }
+
+    .upload-card {
+        padding: 23px 18px;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}
